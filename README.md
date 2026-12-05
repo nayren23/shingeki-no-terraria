@@ -1,6 +1,23 @@
-# shingeki-no-terraria
-Le personnage est un habitant de l’île nommé “Paradis” désirant plus que tout la liberté. En effet, en raison de la présence des titans, les habitants de cette île sont reclus dans celle-ci, ce qui empêche le protagoniste de découvrir le monde. Il a pour objectif final d’éliminer le titan originel qui crée tous les autres afin de connaître la liberté et découvrir le monde.
+# Shingeki no Terraria
 
-Notre personnage va donc sortir de la ville afin de se faire son propre équipement et avoir les matériaux requis pour construire un bateau afin d’aller sur le pays de l’ennemi qui se nomme “Mahr”.
+Jeu 2D développé en trinôme dans le cadre d'un projet de fin de semestre.
 
-Pour vaincre le boss final, il faudra d’abord vaincre les titans du pays. Les ennemis vaincus lui donneront un liquide de titan qui va lui permettre de créer une potion qui est nécessaire au personnage afin de se transformer en titan quand il veut. Cette transformation lui permettra de tuer le boss final car il ne peut mourir que par un de ses semblables.
+Le projet mélange l'idée d'un jeu d'exploration en blocs, dans l'esprit de Terraria, avec un univers inspiré de *Shingeki no Kyojin*. Le scénario imaginé suit Eren, qui quitte l'île Paradis pour explorer le monde et affronter les Titans.
+
+Le dépôt contient le code Java, les écrans FXML et les ressources graphiques du jeu. On y retrouve notamment les classes liées au personnage, aux contrôles, au terrain et à l'inventaire.
+
+## Technologies
+
+- Java
+- JavaFX
+- FXML
+
+## Lancer le projet
+
+Le projet utilise une structure Eclipse. Il faut l'importer dans l'IDE et configurer JavaFX dans l'environnement avant de le lancer depuis la classe `jeu.Main`.
+
+La configuration JavaFX dépend de l'installation locale de l'IDE ; elle n'est pas fournie automatiquement par le dépôt.
+
+## État du projet
+
+Projet universitaire terminé. Le code est conservé comme archive et n'est plus maintenu.
